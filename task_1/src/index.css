@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-beige text-navy font-sans antialiased overflow-x-hidden selection:bg-teal selection:text-white;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/50 shadow-sm rounded-2xl;
+  }
+  
+  .glass-card-hover {
+    @apply transition-all duration-300 hover:bg-white hover:shadow-md hover:-translate-y-1;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-navy to-teal;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl bg-teal text-white font-medium shadow-sm
+           transition-all duration-300 hover:bg-navy hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 rounded-xl bg-white border border-skyblue text-navy font-medium shadow-sm
+           transition-all duration-300 hover:bg-skyblue/30;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EFEB; 
+}
+::-webkit-scrollbar-thumb {
+  background: #C8D9E6; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #567C8D; 
+}
